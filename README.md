@@ -20,9 +20,9 @@ Hadamard (1893), and at this size the answer is still unknown. This is the best 
 $$|\det M| = 341 \cdot 29^{57} \cdot 2^{116} \approx 6.44 \times 10^{120}$$
 
 That is 0.59% above the previous record, 339 · 29<sup>57</sup> · 2<sup>116</sup>
-([Ahluwalia, 15 December 2026](https://github.com/daniel-munro/leaps-in-bounds/pull/541)). It was submitted to
-[Leaps in Bounds](https://leapsinbounds.org/constants/hadamard-maxdet-117/), the public list of these bounds, as
-[pull request #1072](https://github.com/daniel-munro/leaps-in-bounds/pull/1072).
+([Ahluwalia, 15 December 2026](https://github.com/daniel-munro/leaps-in-bounds/pull/541)). On 30 December 2026
+[Leaps in Bounds](https://leapsinbounds.org/constants/hadamard-maxdet-117/), the public list of these bounds, accepted it
+as the current record ([pull request #1072](https://github.com/daniel-munro/leaps-in-bounds/pull/1072)).
 
 ## Check it in two seconds
 

@@ -20,9 +20,9 @@ de 2026:
 $$|\det M| = 341 \cdot 29^{57} \cdot 2^{116} \approx 6{,}44 \times 10^{120}$$
 
 Supera en un 0,59 % el récord anterior, 339 · 29<sup>57</sup> · 2<sup>116</sup>
-([Ahluwalia, 15 de diciembre de 2026](https://github.com/daniel-munro/leaps-in-bounds/pull/541)). Está enviado a
-[Leaps in Bounds](https://leapsinbounds.org/constants/hadamard-maxdet-117/), la lista pública de estos récords, en el
-[pull request #1072](https://github.com/daniel-munro/leaps-in-bounds/pull/1072).
+([Ahluwalia, 15 de diciembre de 2026](https://github.com/daniel-munro/leaps-in-bounds/pull/541)). El 30 de diciembre de 2026
+[Leaps in Bounds](https://leapsinbounds.org/constants/hadamard-maxdet-117/), la lista pública de estos récords, lo aceptó
+como récord vigente ([pull request #1072](https://github.com/daniel-munro/leaps-in-bounds/pull/1072)).
 
 ## Compruébalo en dos segundos
 
