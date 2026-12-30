@@ -8,6 +8,7 @@
 # Un determinante mayor para matrices de signos de 117 × 117
 
 [![verify](https://github.com/jowigutierrez/hadamard-d117-record/actions/workflows/verify.yml/badge.svg)](https://github.com/jowigutierrez/hadamard-d117-record/actions/workflows/verify.yml)
+[![leaps-in-bounds](https://img.shields.io/github/pulls/detail/state/daniel-munro/leaps-in-bounds/1072?label=leaps-in-bounds)](https://github.com/daniel-munro/leaps-in-bounds/pull/1072)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-yellow.svg)](LICENSE)
@@ -19,7 +20,9 @@ de 2026:
 $$|\det M| = 341 \cdot 29^{57} \cdot 2^{116} \approx 6{,}44 \times 10^{120}$$
 
 Supera en un 0,59 % el récord anterior, 339 · 29<sup>57</sup> · 2<sup>116</sup>
-([Ahluwalia, 15 de diciembre de 2026](https://github.com/daniel-munro/leaps-in-bounds/pull/541)).
+([Ahluwalia, 15 de diciembre de 2026](https://github.com/daniel-munro/leaps-in-bounds/pull/541)). Está enviado a
+[Leaps in Bounds](https://leapsinbounds.org/constants/hadamard-maxdet-117/), la lista pública de estos récords, en el
+[pull request #1072](https://github.com/daniel-munro/leaps-in-bounds/pull/1072).
 
 ## Compruébalo en dos segundos
 
