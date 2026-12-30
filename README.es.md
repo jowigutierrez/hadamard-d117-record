@@ -90,7 +90,7 @@ Es un ejemplo mejor, no una prueba de que no exista otro mayor. El máximo en el
 La construcción de Orrick y Solomon convierte una matriz de Hadamard de orden $4k$ y tres de sus filas en una matriz
 de orden $4k+1$ con
 
-$$|\det| = \left(2k + \tfrac{\nu}{4}\right) k^{2k-1} \, 2^{4k}$$
+$$|\det| = \left(2k + \tfrac{\nu}{4}\right) k^{2k-1} \cdot 2^{4k}$$
 
 Aquí $\nu$ mide lo desequilibradas que quedan las demás filas respecto al producto de esas tres. Cuanto mayor es
 $\nu$, mayor es el determinante.

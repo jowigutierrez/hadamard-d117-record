@@ -89,7 +89,7 @@ This is a better example, not a proof that nothing larger exists. The maximum at
 Orrick and Solomon's construction turns a Hadamard matrix of order $4k$ and three of its rows into a matrix of
 order $4k+1$ with
 
-$$|\det| = \left(2k + \tfrac{\nu}{4}\right) k^{2k-1} \, 2^{4k}$$
+$$|\det| = \left(2k + \tfrac{\nu}{4}\right) k^{2k-1} \cdot 2^{4k}$$
 
 Here $\nu$ measures how unbalanced the other rows are against the product of those three. The larger $\nu$, the
 larger the determinant.
